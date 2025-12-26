@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Candy Bar - Cine Córdoba Center</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+</head>
+
+<body>
+  <h1>Candy Bar - Cine Córdoba Center</h1>
+     <p id="mensajeFinal"></p>
+
+  <section>
+    <h2>Datos del cliente</h2>
+
+    <label for="nombreCliente">Nombre:</label>
+    <input id="nombreCliente" type="text" />
+
+    <br><br>
+
+    <label for="filaButaca">Fila:</label>
+    <input id="filaButaca" type="text" />
+
+    <br><br>
+
+    <label for="numeroButaca">Asiento:</label>
+    <input id="numeroButaca" type="text" />
+  </section>
+
+  <br>
+
+
+  <section>
+    <h2>Menú Candy Bar</h2>
+
+    <ul id="listaProductos"></ul>
+
+    <label for="inputProductoId">Ingresá el número del producto:</label>
+    <input id="inputProductoId" type="text" />
+    <button id="btnAgregarProducto">Agregar al carrito</button>
+  </section>
+
+  <br>
+
+
+  <section>
+    <h2>Carrito</h2>
+
+    <ul id="listaCarrito"></ul>
+    <p>Total: $ <span id="total">0</span></p>
+  </section>
+
+  <br>
+
+
+  <section>
+    <h2>Resumen del pedido</h2>
+    <button id="btnFinalizarPedido">Finalizar pedido</button>
+  </section>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+
+  <script src="./simPedidos.js"></script>
+</body>
+</html>

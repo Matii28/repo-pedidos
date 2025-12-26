@@ -1,0 +1,11 @@
+[
+  { "id": 1, "nombre": "Pochoclos chicos", "precio": 3500 },
+  { "id": 2, "nombre": "Pochoclos medianos", "precio": 4200 },
+  { "id": 3, "nombre": "Pochoclos grandes", "precio": 5200 },
+  { "id": 4, "nombre": "Gaseosa chica", "precio": 2500 },
+  { "id": 5, "nombre": "Gaseosa grande", "precio": 3200 },
+  { "id": 6, "nombre": "Agua mineral", "precio": 2200 },
+  { "id": 7, "nombre": "Nachos con queso", "precio": 4800 },
+  { "id": 8, "nombre": "Pancho clásico", "precio": 3500 },
+  { "id": 9, "nombre": "Combo pochoclos + gaseosa", "precio": 7500 }
+]
